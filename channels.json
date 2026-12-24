@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:18:45 (TSİ)",
+  "updated_at": "2026-12-24 14:17:41 (TSİ)",
   "total_unique_channels": 206,
   "total_extended_entries": 445,
   "total_kids_channels": 12,
@@ -9,9 +9,9 @@
     "TOP 50": 49,
     "Çocuk": 12,
     "Haber": 28,
-    "Spor": 15,
+    "Spor": 14,
     "Belgesel": 5,
-    "Müzik": 20,
+    "Müzik": 21,
     "Sinema & Dizi": 9,
     "Kültür & Dini": 13,
     "Yerel": 88
@@ -579,6 +579,14 @@
       "is_verified": false
     },
     {
+      "name": "Kanal 33",
+      "category": "Yerel",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/kanal-33-tr.png",
+      "epg_id": "",
+      "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "Kanal 53",
       "category": "Yerel",
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EK5%3C/text%3E%3C/svg%3E",
@@ -955,6 +963,14 @@
       "is_verified": false
     },
     {
+      "name": "Number 1 Türk",
+      "category": "Müzik",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/nr1-turk-tr.png",
+      "epg_id": "",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "POWER LOVE",
       "category": "Müzik",
       "logo": "https://i.ibb.co/bJL1VnX/power-love.png",
@@ -1176,14 +1192,6 @@
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EGGT%3C/text%3E%3C/svg%3E",
       "epg_id": "",
       "url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "Güneydoğu TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JT5pp3Y.png",
-      "epg_id": "",
-      "url": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1411,14 +1419,6 @@
       "is_verified": false
     },
     {
-      "name": "Eurosport 1 Turkiye",
-      "category": "Spor",
-      "logo": "https://i.imgur.com/olQJgm7.png",
-      "epg_id": "",
-      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85",
-      "is_verified": false
-    },
-    {
       "name": "EuroStar",
       "category": "Yerel",
       "logo": "https://i.imgur.com/kb165Ot.png",
@@ -1440,14 +1440,6 @@
       "logo": "https://i.imgur.com/ZbUSlOC.png",
       "epg_id": "",
       "url": "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "Guneydogu TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JT5pp3Y.png",
-      "epg_id": "",
-      "url": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1600,6 +1592,14 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tbmm-tv-tr.png",
       "epg_id": "",
       "url": "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "Thaqalayn TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/u02FSgI.png",
+      "epg_id": "",
+      "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
       "is_verified": false
     },
     {
