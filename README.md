@@ -2,16 +2,16 @@
 
 <div align="center">
 
-[![Otomatik Güncelleme](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/actions/workflows/update.yml/badge.svg)](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/actions/workflows/update.yml)
-[![Yasal FTA](https://img.shields.io/badge/Yasal-%25100%20FTA%20A%C3%A7%C4%B1k%20Yay%C4%B1n-success.svg?logo=checkmarx&logoColor=white)](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8#-%C5%9F%C4%B1k%C3%A7a-sorulan-sorular-sss)
-[![EPG Desteği](https://img.shields.io/badge/EPG-Otomatik%20XMLTV-purple.svg?logo=rss&logoColor=white)](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8#-do%C4%9Frudan-epg-program-rehberi-adresi)
-[![API JSON](https://img.shields.io/badge/API-channels.json-blueviolet.svg?logo=json&logoColor=white)](https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/channels.json)
+[![Otomatik Güncelleme](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/actions/workflows/update.yml/badge.svg)](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/actions/workflows/update.yml)
+[![Yasal FTA](https://img.shields.io/badge/Yasal-%25100%20FTA%20A%C3%A7%C4%B1k%20Yay%C4%B1n-success.svg?logo=checkmarx&logoColor=white)](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8#-%C5%9F%C4%B1k%C3%A7a-sorulan-sorular-sss)
+[![EPG Desteği](https://img.shields.io/badge/EPG-Otomatik%20XMLTV-purple.svg?logo=rss&logoColor=white)](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8#-do%C4%9Frudan-epg-program-rehberi-adresi)
+[![API JSON](https://img.shields.io/badge/API-channels.json-blueviolet.svg?logo=json&logoColor=white)](https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/channels.json)
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-blue.svg?logo=opensourceinitiative&logoColor=white)](LICENSE)
-[![GitHub Stars](https://img.shields.io/github/stars/YosemiteSam6/turkiye-iptv-m3u-m3u8?style=social)](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/umutderler66/turkiye-iptv-m3u-m3u8?style=social)](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/stargazers)
 
 **Google TV / Android TV, Apple TV, Smart TV (Samsung Tizen, LG webOS) ve tüm mobil cihazlar için optimize edilmiş; %100 yerli, yedekli (failover) yayın korumalı ve otomatik EPG destekli profesyonel Türkiye IPTV platformu.**
 
-[🌐 Canlı Web Sitesi (GitHub Pages)](https://yosemitesam6.github.io/turkiye-iptv-m3u-m3u8/) • [🚨 Bozuk Kanal Bildir](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/issues/new?template=broken_channel.yml) • [📺 Yeni Kanal Öner](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/issues/new?template=channel_request.yml)
+[🌐 Canlı Web Sitesi (GitHub Pages)](https://umutderler66.github.io/turkiye-iptv-m3u-m3u8/) • [🚨 Bozuk Kanal Bildir](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/issues/new?template=broken_channel.yml) • [📺 Yeni Kanal Öner](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/issues/new?template=channel_request.yml)
 
 </div>
 
@@ -76,33 +76,33 @@ Televizyonunuzdaki IPTV uygulamasına doğrudan girebileceğiniz linkler:
 
 ### 1. 📺 Genel Liste (Tüm Türkiye Kanalları - Kategorili & EPG)
 ```text
-https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u
+https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u
 ```
 > **Hızlı CDN Alternatifi (Hızlı İndirme):**
 > ```text
-> https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/kanallar.m3u
+> https://cdn.jsdelivr.net/gh/umutderler66/turkiye-iptv-m3u-m3u8@main/kanallar.m3u
 > ```
 
 ---
 
 ### 2. 🧒 Çocuk Özel Listesi (Sadece Çocuk Kanalları - Güvenli Profil)
 ```text
-https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.m3u
+https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u
 ```
 > **Hızlı CDN Alternatifi:**
 > ```text
-> https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/cocuk.m3u
+> https://cdn.jsdelivr.net/gh/umutderler66/turkiye-iptv-m3u-m3u8@main/cocuk.m3u
 > ```
 
 ---
 
 ### 3. ⭐ TOP 50 Özel Listesi (Sadece En Çok İzlenen 50 Kanal)
 ```text
-https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u
+https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u
 ```
 > **Hızlı CDN Alternatifi:**
 > ```text
-> https://cdn.jsdelivr.net/gh/YosemiteSam6/turkiye-iptv-m3u-m3u8@main/top50.m3u
+> https://cdn.jsdelivr.net/gh/umutderler66/turkiye-iptv-m3u-m3u8@main/top50.m3u
 > ```
 
 ---
@@ -118,7 +118,7 @@ https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz
 ### 5. 📊 API & JSON Veri Çıktısı (`channels.json`)
 Geliştiriciler, web siteleri ve botlar için tüm canlı kanalların logo, URL, kategori ve canlılık durumunu içeren makine tarafından okunabilir JSON akışı:
 ```text
-https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/channels.json
+https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/channels.json
 ```
 
 ---
@@ -145,7 +145,7 @@ https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/channe
 
 1. App Store'dan **IPTVX**, **GSE Smart IPTV** veya **VLC Player** uygulamasını indirin.
 2. Çalma Listesi Ekle (Add Remote Playlist) butonuna dokunun.
-3. `https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u` linkini yapıştırın.
+3. `https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u` linkini yapıştırın.
 
 ---
 
@@ -196,7 +196,7 @@ https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/channe
 ## 🌐 Canlı Web Sitesi (GitHub Pages)
 
 Çalma listesi bağlantılarını tek tıkla kopyalamak ve mobil / TV tarayıcısından hızlıca erişmek için web sitesini ziyaret edebilirsiniz:  
-👉 **[https://yosemitesam6.github.io/turkiye-iptv-m3u-m3u8/](https://yosemitesam6.github.io/turkiye-iptv-m3u-m3u8/)**
+👉 **[https://umutderler66.github.io/turkiye-iptv-m3u-m3u8/](https://umutderler66.github.io/turkiye-iptv-m3u-m3u8/)**
 
 ---
 
