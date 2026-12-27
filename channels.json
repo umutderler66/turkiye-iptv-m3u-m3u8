@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-26 13:53:32 (TSİ)",
-  "total_unique_channels": 209,
-  "total_extended_entries": 451,
-  "total_kids_channels": 13,
+  "updated_at": "2026-12-27 14:02:00 (TSİ)",
+  "total_unique_channels": 208,
+  "total_extended_entries": 449,
+  "total_kids_channels": 14,
   "total_top50_channels": 49,
   "category_counts": {
-    "TÜM KANALLAR (A-Z Sıralı)": 209,
+    "TÜM KANALLAR (A-Z Sıralı)": 208,
     "TOP 50": 49,
-    "Çocuk": 13,
-    "Haber": 28,
-    "Spor": 14,
+    "Çocuk": 14,
+    "Haber": 26,
+    "Spor": 13,
     "Belgesel": 5,
     "Müzik": 21,
     "Sinema & Dizi": 9,
     "Kültür & Dini": 14,
-    "Yerel": 89
+    "Yerel": 90
   },
   "epg_source": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
   "playlists": {
@@ -883,6 +883,14 @@
       "is_verified": false
     },
     {
+      "name": "TJK TV",
+      "category": "Spor",
+      "logo": "https://i.ibb.co/PrkXrRn/tjk-tv.png",
+      "epg_id": "",
+      "url": "https://tjktv-live.tjk.org/tjktv_1080p.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "TurkHaber TV",
       "category": "Haber",
       "logo": "https://i.ibb.co/ySv65wg/turk-haber.png",
@@ -1387,6 +1395,14 @@
       "is_verified": false
     },
     {
+      "name": "Cartoonito MENA Turkiye",
+      "category": "Çocuk",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+      "epg_id": "",
+      "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "CNN Turk",
       "category": "Yerel",
       "logo": "https://i.ibb.co/bFsmkwJ/cnn-turk.png",
@@ -1432,14 +1448,6 @@
       "logo": "https://i.imgur.com/kb165Ot.png",
       "epg_id": "",
       "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
-      "is_verified": false
-    },
-    {
-      "name": "Finans Turk TV",
-      "category": "Haber",
-      "logo": "https://i.ibb.co/wBwmB1T/iY0osc7.png",
-      "epg_id": "",
-      "url": "https://yayin30.haber100.com/live/finansturk/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1499,11 +1507,11 @@
       "is_verified": false
     },
     {
-      "name": "KRT TV",
-      "category": "Haber",
-      "logo": "https://i.imgur.com/9ZKqdQJ.png",
-      "epg_id": "KRT.tr",
-      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
+      "name": "Koza TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/jeFTUGp.png",
+      "epg_id": "",
+      "url": "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8",
       "is_verified": false
     },
     {
@@ -1563,6 +1571,14 @@
       "is_verified": false
     },
     {
+      "name": "Radyo Gunes",
+      "category": "Yerel",
+      "logo": "https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png",
+      "epg_id": "",
+      "url": "https://hls.radyogunes.com/live-video/visual.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "RTG int.",
       "category": "Yerel",
       "logo": "https://i.imgur.com/ZpUNou4.png",
@@ -1587,14 +1603,6 @@
       "is_verified": false
     },
     {
-      "name": "Sozcu TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/BxpdvsG.png",
-      "epg_id": "",
-      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "TBMM TV",
       "category": "Haber",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tbmm-tv-tr.png",
@@ -1608,22 +1616,6 @@
       "logo": "https://i.imgur.com/u02FSgI.png",
       "epg_id": "",
       "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "Tivibu Spor",
-      "category": "Spor",
-      "logo": "https://i.imgur.com/qvrKQY3.png",
-      "epg_id": "",
-      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "TJK TV",
-      "category": "Spor",
-      "logo": "https://i.imgur.com/3zHdkYG.png",
-      "epg_id": "",
-      "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
       "is_verified": false
     },
     {
