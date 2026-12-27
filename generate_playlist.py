@@ -1595,12 +1595,12 @@ def build_playlist():
         "category_counts": {cat: cat_counts.get(cat, 0) for cat in CATEGORY_ORDER if cat in cat_counts},
         "epg_source": EPG_URL,
         "playlists": {
-            "all_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-            "all_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8",
-            "kids_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.m3u",
-            "kids_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8",
-            "top50_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u",
-            "top50_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u8"
+            "all_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+            "all_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8",
+            "kids_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u",
+            "kids_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8",
+            "top50_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u",
+            "top50_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u8"
         },
         "channels": [
             {

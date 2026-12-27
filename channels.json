@@ -18,12 +18,12 @@
   },
   "epg_source": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
   "playlists": {
-    "all_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
-    "all_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8",
-    "kids_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.m3u",
-    "kids_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8",
-    "top50_m3u": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u",
-    "top50_m3u8": "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u8"
+    "all_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u",
+    "all_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8",
+    "kids_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u",
+    "kids_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8",
+    "top50_m3u": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u",
+    "top50_m3u8": "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u8"
   },
   "channels": [
     {

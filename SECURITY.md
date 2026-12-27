@@ -13,7 +13,7 @@ Bu proje, internet üzerinde kamuya açık (Free-To-Air / FTA) olarak yayın yap
    - Listede yalnızca kamuya ücretsiz sunulan şifresiz FTA kanallar yer almaktadır. Ücretli/şifreli yayınlara (Digiturk, beIN Sports, Exxen vb.) asla yer verilmez.
 
 3. **Kaldırma Talebi (Takedown Request):**
-   - Hak sahibi bir yayıncı kuruluş veya yetkili temsilcisiyseniz ve yayınınızın bu açık dizinde listelenmesini istemiyorsanız, lütfen [Issues](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/issues) üzerinden veya doğrudan e-posta/iletişim yoluyla bildirin.
+   - Hak sahibi bir yayıncı kuruluş veya yetkili temsilcisiyseniz ve yayınınızın bu açık dizinde listelenmesini istemiyorsanız, lütfen [Issues](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/issues) üzerinden veya doğrudan e-posta/iletişim yoluyla bildirin.
    - Talebiniz incelendikten sonra ilgili yayın adresi 24 saat içerisinde çalma listelerinden kalıcı olarak kaldırılacaktır.
 
 ---

@@ -24,7 +24,7 @@ Değişiklik yapmadan veya yeni bir kanal eklemeden önce projeyi yerel makineni
 
 1. **Depoyu klonlayın:**
    ```bash
-   git clone https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8.git
+   git clone https://github.com/umutderler66/turkiye-iptv-m3u-m3u8.git
    cd turkiye-iptv-m3u-m3u8
    ```
 
@@ -68,7 +68,7 @@ Eklenen kanal objesi şu standartlara sahip olmalıdır:
 ## 🚨 Bozuk veya Donan Kanal Bildirimi
 
 Bir kanal yayını açılmıyor, donuyor veya logosu hatalıysa:
-1. GitHub [Issues](https://github.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/issues) sekmesine gidin.
+1. GitHub [Issues](https://github.com/umutderler66/turkiye-iptv-m3u-m3u8/issues) sekmesine gidin.
 2. **Bozuk Kanal Bildirimi** şablonunu seçin ve formu doldurun.
 3. Varsa hatanın ekran görüntüsünü veya hata kodunu ekleyin.
 
