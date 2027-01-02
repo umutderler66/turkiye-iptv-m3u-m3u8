@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-01 15:26:13 (TSİ)",
-  "total_unique_channels": 207,
-  "total_extended_entries": 446,
+  "updated_at": "2027-01-02 14:14:56 (TSİ)",
+  "total_unique_channels": 209,
+  "total_extended_entries": 450,
   "total_kids_channels": 12,
   "total_top50_channels": 48,
   "category_counts": {
-    "TÜM KANALLAR (A-Z Sıralı)": 207,
+    "TÜM KANALLAR (A-Z Sıralı)": 209,
     "TOP 50": 48,
     "Çocuk": 12,
     "Haber": 28,
     "Spor": 9,
-    "Belgesel": 5,
-    "Müzik": 20,
+    "Belgesel": 6,
+    "Müzik": 19,
     "Sinema & Dizi": 9,
     "Kültür & Dini": 15,
-    "Yerel": 93
+    "Yerel": 95
   },
   "epg_source": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
   "playlists": {
@@ -939,14 +939,6 @@
       "is_verified": false
     },
     {
-      "name": "Number 1 Türk",
-      "category": "Müzik",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/nr1-turk-tr.png",
-      "epg_id": "",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "POWER LOVE",
       "category": "Müzik",
       "logo": "https://i.ibb.co/bJL1VnX/power-love.png",
@@ -1083,14 +1075,6 @@
       "is_verified": false
     },
     {
-      "name": "ARAS TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/JsDCyWG.png",
-      "epg_id": "",
-      "url": "https://2.rtmp.org/tv217/yayin.stream/chunklist.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "Bodrum Kent TV",
       "category": "Yerel",
       "logo": "https://static.daktilo.com/sites/1600/uploads/2024/07/27/social.png",
@@ -1184,6 +1168,14 @@
       "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%2290%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20rx%3D%2214%22%20fill%3D%22%230f172a%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20dominant-baseline%3D%22middle%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2224%22%20fill%3D%22%2338bdf8%22%3EGGT%3C/text%3E%3C/svg%3E",
       "epg_id": "",
       "url": "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "Güneydoğu TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/JT5pp3Y.png",
+      "epg_id": "",
+      "url": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1307,6 +1299,14 @@
       "is_verified": false
     },
     {
+      "name": "Aras TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/JsDCyWG.png",
+      "epg_id": "",
+      "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "AS TV",
       "category": "Yerel",
       "logo": "https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",
@@ -1363,6 +1363,14 @@
       "is_verified": false
     },
     {
+      "name": "Discovery Channel",
+      "category": "Yerel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "epg_id": "",
+      "url": "https://one.st23.lol/hls/discovery/index.m3u8",
+      "is_verified": false
+    },
+    {
       "name": "Diyar TV",
       "category": "Yerel",
       "logo": "https://i.imgur.com/qWkHjRA.png",
@@ -1416,6 +1424,14 @@
       "logo": "https://i.imgur.com/ZbUSlOC.png",
       "epg_id": "",
       "url": "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "Guneydogu TV",
+      "category": "Yerel",
+      "logo": "https://i.imgur.com/JT5pp3Y.png",
+      "epg_id": "",
+      "url": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
       "is_verified": false
     },
     {
@@ -1491,14 +1507,6 @@
       "is_verified": false
     },
     {
-      "name": "Mercan TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/3CWV8bS.png",
-      "epg_id": "",
-      "url": "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8",
-      "is_verified": false
-    },
-    {
       "name": "Moj TV",
       "category": "Yerel",
       "logo": "https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",
@@ -1512,6 +1520,22 @@
       "logo": "https://i.imgur.com/xj1gvrq.png",
       "epg_id": "",
       "url": "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "National Geographic",
+      "category": "Yerel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "epg_id": "NATIONAL.GEOGRAPHIC.HD.tr",
+      "url": "https://one.st23.lol/hls/natgeo/index.m3u8",
+      "is_verified": false
+    },
+    {
+      "name": "National Geographic Wild",
+      "category": "Belgesel",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "epg_id": "",
+      "url": "https://one.st23.lol/hls/natgeowild/index.m3u8",
       "is_verified": false
     },
     {
@@ -1592,14 +1616,6 @@
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/tbmm-tv-tr.png",
       "epg_id": "",
       "url": "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8",
-      "is_verified": false
-    },
-    {
-      "name": "Thaqalayn TV",
-      "category": "Yerel",
-      "logo": "https://i.imgur.com/u02FSgI.png",
-      "epg_id": "",
-      "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
       "is_verified": false
     },
     {
